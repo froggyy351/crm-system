@@ -1,0 +1,27 @@
+# ==========================
+# バックエンド
+# ==========================
+backend/target/
+backend/csv-export/
+backend/src/main/resources/application.yml
+
+# ==========================
+# フロントエンド
+# ==========================
+frontend/node_modules/
+frontend/build/
+
+# ==========================
+# IDE・エディタ
+# ==========================
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# ==========================
+# OS
+# ==========================
+.DS_Store
+Thumbs.db

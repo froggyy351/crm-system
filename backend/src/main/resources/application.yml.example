@@ -1,0 +1,35 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/crm_db
+    username: postgres
+    password: your_password_here
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  # Spring Batchのテーブル自動作成
+  batch:
+    jdbc:
+      initialize-schema: always
+    job:
+      enabled: false
+
+# JWT設定
+jwt:
+  secret: your_base64_encoded_secret_here
+  expiration: 86400000
+
+# CSVエクスポート出力先
+batch:
+  csv:
+    output-dir: ./csv-export
+
+server:
+  port: 8080
